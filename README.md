@@ -24,6 +24,10 @@ depth camera ──┤
 RGB camera ────┴─> YOLOv10 (GPU) ─> detection
 ```
 
+## Code
+
+- [velodynepuck_HiRes_ros2](https://github.com/Nameless0l/velodynepuck_HiRes_ros2): Docker environment for the Velodyne VLP-16 Lidar under ROS 2 Jazzy, adapted from the work of Alfredo Gómez Mendoza and Tobit Flatscher. My changes: configuration for the Lidar model used on the platform and the topics that display the map.
+
 ## Tech stack
 
 `C/C++` · `Nvidia Jetson` · `CUDA` · `YOLOv10` · `SLAM` · `Velodyne VLP-16` · `Python` · `Docker` · `Onshape`
